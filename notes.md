@@ -1,4 +1,4 @@
-## Day-1
+## 🔸Day-1
 
 ```bash
 py --version	                # Check Python version
@@ -18,7 +18,7 @@ for i in *.py; do echo "$i"; done      # print filenames
 ```
 ---
 
-## Day-2 Python Data Types 
+## 🔸Day-2 Python Data Types 
 
 ## What are Data Types in Python?
 
@@ -194,7 +194,7 @@ Examples: Integer, Float, Complex, String, Tuple, Boolean, NoneType
 
 ---
 
-## Day-3 Keywords & Variables
+## 🔸Day-3 Keywords & Variables
 
 ## 1. Python Keywords
 
