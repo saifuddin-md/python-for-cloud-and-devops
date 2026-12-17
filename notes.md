@@ -196,7 +196,7 @@ Examples: Integer, Float, Complex, String, Tuple, Boolean, NoneType
 
 ## 🔸Day-3 Keywords & Variables
 
-## 1. Python Keywords
+### 1. Python Keywords
 
 **Definition:** Keywords are reserved words in Python that have predefined meanings. They cannot be used as variable names, function names, or identifiers.
 
@@ -234,7 +234,7 @@ print(keyword.kwlist)
 
 ---
 
-## 2. Python Variables
+### 2. Python Variables
 
 **Definition:** A variable is a name that refers to a value stored in memory. Python is a dynamically typed language, so we do not need to declare the data type explicitly.
 
@@ -336,10 +336,10 @@ Hello Python
 ```python
 name = "Saifuddin"  # Global variable
 
-def display():
+def display():      # desplay is here function name
     print(name)
 
-display()
+display()           # called the function
 ```
 
 **Output:**
