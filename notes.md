@@ -18,17 +18,13 @@ for i in *.py; do echo "$i"; done      # print filenames
 ```
 ---
 
-## Day-2 Data Types Strings String Handling Functions 
+## Day-2 Python Data Types 
 
-## Python Data Types
+## What are Data Types in Python?
 
-## 1. What are Data Types in Python?
+Data types define the type of data that a variable can store. Python automatically identifies the data type based on the assigned value. Python is a dynamically typed language. You do not need to declare a variable's data type explicitly.
 
-Data types define the type of data that a variable can store.
-
-Python automatically identifies the data type based on the assigned value.
-
-### Example:
+**Example:**
 
 ```python
 name = "Saifuddin"
@@ -44,9 +40,7 @@ is_employee = True
 
 ---
 
-## 2. Types of Data Types in Python
-
-Python has the following main built-in data types:
+## Types of Data Types in Python
 
 ### 1. Numeric Data Types
 
@@ -142,7 +136,7 @@ result = None
 
 ---
 
-## 3. How to Check Data Types?
+## How to Check Data Types?
 
 Python provides the `type()` function to check the data type of a variable.
 
@@ -171,43 +165,19 @@ print(type(is_active))
 
 ---
 
-## 4. Mutable vs Immutable Data Types
+## Mutable vs Immutable Data Types
 
-### Mutable Data Types
+**Mutable Data Types:** Values can be changed after creation.
 
-Values can be changed after creation.
+Examples: List, Dictionary, Set
 
-Examples:
-- List
-- Dictionary
-- Set
+**Immutable Data Types:** Values cannot be changed after creation.
 
-### Immutable Data Types
-
-Values cannot be changed after creation.
-
-Examples:
-- Integer
-- Float
-- Complex
-- String
-- Tuple
-- Boolean
-- NoneType
-
-| Mutable | Immutable |
-|---------|-----------|
-| List | Integer |
-| Dictionary | Float |
-| Set | Complex |
-| | String |
-| | Tuple |
-| | Boolean |
-| | NoneType |
+Examples: Integer, Float, Complex, String, Tuple, Boolean, NoneType
 
 ---
 
-## 5. Quick Revision
+## Quick Revision
 
 | Data Type | Example | Purpose |
 |-----------|---------|---------|
@@ -224,97 +194,4 @@ Examples:
 
 ---
 
-## 6. Important Interview Questions
-
-**Q1. What are data types in Python?**
-
-Data types define the type of value a variable can store, such as integer, string, float, and boolean.
-
-**Q2. What is the difference between List and Tuple?**
-
-- List is mutable (changeable).
-- Tuple is immutable (unchangeable).
-
-**Q3. What is the difference between List and Set?**
-
-- List allows duplicate values and maintains order.
-- Set stores unique values and does not guarantee order.
-
-**Q4. What is a Dictionary in Python?**
-
-A dictionary stores data in key-value pairs.
-
-**Q5. How do you check the data type of a variable?**
-
-Using Python's built-in `type()` function.
-
-```python
-x = 100
-print(type(x))
-```
-
-Output:
-
-```text
-<class 'int'>
-```
-
-**Q6. What is the difference between Mutable and Immutable?**
-
-- Mutable: Values can be modified after creation.
-- Immutable: Values cannot be modified after creation.
-
----
-
-## 7. Practice Programs
-
-### Program 1: Check Data Types
-
-```python
-name = "Saifuddin"
-age = 28
-salary = 45000.50
-is_active = True
-
-print(type(name))
-print(type(age))
-print(type(salary))
-print(type(is_active))
-```
-
-### Program 2: List Example
-
-```python
-fruits = ["Apple", "Banana", "Mango"]
-
-fruits.append("Orange")
-
-print(fruits)
-```
-
-### Program 3: Dictionary Example
-
-```python
-employee = {
-    "name": "Saifuddin",
-    "role": "DevOps Engineer",
-    "experience": 8
-}
-
-print(employee["name"])
-print(employee["role"])
-```
-
----
-
-## 8. Important Points to Remember
-
-- Python is a dynamically typed language.
-- You do not need to declare a variable's data type explicitly.
-- Use `type()` to check the data type.
-- List, Dictionary, and Set are mutable.
-- String, Tuple, Integer, Float, and Boolean are immutable.
-- Dictionary stores data in key-value pairs.
-- Set stores unique elements.
-
-**Interview Preparation Tip:** Focus on List, Tuple, Set, Dictionary, and Mutable vs Immutable concepts. These are important Python fundamentals for DevOps automation and scripting.
+## Day-3 Keywords & Variables
