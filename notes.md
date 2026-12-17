@@ -12,6 +12,9 @@ py -m pip install requests	# Install a Python package
 py -m pip show requests	        # Show package details
 py -m pip uninstall requests	# Uninstall a package
 py -m venv .venv	        # Create a virtual environment
+
+for i in *.py; do python3 "$i"; done   # execute all Python files in the current directory
+for i in *.py; do echo "$i"; done      # print filenames
 ```
 ---
 
