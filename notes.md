@@ -194,7 +194,8 @@ Examples: Integer, Float, Complex, String, Tuple, Boolean, NoneType
 
 ---
 
-#🔸Day-3 Keywords & Variables
+
+# 🔸 Day-3 Keywords & Variables
 
 ### 1. Python Keywords
 
