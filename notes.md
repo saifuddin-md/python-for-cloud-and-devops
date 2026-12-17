@@ -194,7 +194,7 @@ Examples: Integer, Float, Complex, String, Tuple, Boolean, NoneType
 
 ---
 
-## 🔸Day-3 Keywords & Variables
+#🔸Day-3 Keywords & Variables
 
 ### 1. Python Keywords
 
@@ -408,5 +408,6 @@ print(count)
 - Local variables are declared inside functions.
 - Use the `global` keyword to modify a global variable inside a function.
 
-
 ---
+
+# 🔸Day-4 Functions Modules and Packages 
