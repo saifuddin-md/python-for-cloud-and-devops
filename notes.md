@@ -584,7 +584,7 @@ Here, `calculator.py` is a module imported into `main.py`.
 
 ## 3. Packages in Python
 
-**Definition:** A package is a way to organize related Python modules into directories. A package helps manage large Python projects by grouping related modules together.
+**Definition:** A package is a way to organize related Python modules into directories. A package helps manage large Python projects by grouping related modules together. (packages/library are collection of modules)
 
 ### Why Do We Use Packages?
 
@@ -713,6 +713,44 @@ As a DevOps Engineer, Python functions, modules, and packages are useful for:
 - Use `import` to access modules.
 - `__init__.py` is commonly used in regular Python packages.
 - Functions, modules, and packages help organize large Python projects.
+
+## What is PyPI?
+**Answer**: PyPI (Python Package Index) is an online repository where Python developers publish and share Python packages.
+
+Some popular Python packages available on PyPI:
+
+- requests – Makes HTTP requests.
+- numpy – Performs numerical calculations.
+- pandas – Handles and analyzes data.
+- flask – Builds web applications.
+
+Website: https://pypi.org/
+
+## What is pip?
+**Answer:** Pip (Package Installer for Python) is a command-line tool used to install, upgrade, and uninstall Python packages.
+
+```bash
+#pip installation
+C:> py get-pip.py
+
+# Check pip version
+pip --version
+
+# Install a package
+pip install requests
+
+# Upgrade a package
+pip install --upgrade requests
+
+# Uninstall a package
+pip uninstall requests
+
+# List installed packages
+pip list
+
+# Show package details
+pip show requests
+```
 
 ---
 
