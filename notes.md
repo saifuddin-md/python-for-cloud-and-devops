@@ -754,7 +754,300 @@ pip show requests
 
 ---
 
-## 🔸Day-5 
+## 🔸Day-5 Command Line Arguments & Environment Variables
+
+## 1. Command Line Arguments in Python
+
+**Definition:** Command Line Arguments are values passed to a Python script when executing it from the terminal or command prompt. They allow users to provide input without modifying the Python script.
+
+### Why Do We Use Command Line Arguments?
+
+- Pass input directly from the terminal.
+- Make scripts reusable and flexible.
+- Automate tasks using shell scripts.
+- Avoid hardcoding values inside Python scripts.
+
+### Example 1: Using sys.argv
+
+Python provides the `sys` module to access command line arguments.
+
+Create a file named `app.py`.
+
+```python
+import sys
+
+print("Script Name:", sys.argv[0])
+print("User Name:", sys.argv[1])
+print("Environment:", sys.argv[2])
+```
+
+**Run from Terminal:**
+
+```bash
+py app.py Saifuddin production
+```
+
+**Output:**
+
+```text
+Script Name: app.py
+User Name: Saifuddin
+Environment: production
+```
+
+Here:
+
+- `sys.argv[0]` → Script name.
+- `sys.argv[1]` → First argument.
+- `sys.argv[2]` → Second argument.
+
+**Important:** `sys.argv` stores command line arguments as strings.
+
+### Example 2: Using argparse
+
+`argparse` is a built-in Python module used to handle command line arguments more professionally.
+
+```python
+import argparse
+
+parser = argparse.ArgumentParser()
+
+parser.add_argument("--name", help="Enter your name")
+parser.add_argument("--env", help="Enter environment")
+
+args = parser.parse_args()
+
+print("Name:", args.name)
+print("Environment:", args.env)
+```
+
+**Run:**
+
+```bash
+python app.py --name Saifuddin --env production
+```
+
+**Output:**
+
+```text
+Name: Saifuddin
+Environment: production
+```
+
+---
+
+## 2. Environment Variables in Python
+
+**Definition:** Environment Variables are key-value pairs stored outside the Python program at the operating system level. They are used to configure applications and provide sensitive information without hardcoding it into source code.
+
+### Why Do We Use Environment Variables?
+
+- Store application configuration.
+- Avoid hardcoding passwords and credentials.
+- Manage different environments (Dev, QA, Production).
+- Improve security and flexibility.
+- Pass configuration through Docker and CI/CD pipelines.
+
+### Example 1: Accessing Environment Variables
+
+Python provides the built-in `os` module to access environment variables.
+
+```python
+import os
+
+username = os.environ.get("USERNAME")
+
+print("Username:", username)
+```
+
+**Output (example on Windows):**
+
+```text
+Username: Saifuddin
+```
+
+The actual output depends on your operating system account.
+
+### Example 2: Creating and Reading Environment Variables in Python
+
+```python
+import os
+
+os.environ["APP_ENV"] = "production"
+
+environment = os.environ.get("APP_ENV")
+
+print("Environment:", environment)
+```
+
+**Output:**
+
+```text
+Environment: production
+```
+
+**Note:** This sets the variable for the current Python process and its child processes. It does not permanently configure the operating system.
+
+### Example 3: Setting Environment Variables in Linux
+
+Set an environment variable:
+
+```bash
+export APP_ENV=production
+```
+
+Run your Python script:
+
+```bash
+python app.py
+```
+
+Access it in Python:
+
+```python
+import os
+
+environment = os.getenv("APP_ENV")
+
+print(environment)
+```
+
+**Output:**
+
+```text
+production
+```
+
+### Example 4: Setting Environment Variables in Windows PowerShell
+
+Set an environment variable:
+
+```powershell
+$env:APP_ENV = "production"
+```
+
+Access it in Python:
+
+```python
+import os
+
+print(os.getenv("APP_ENV"))
+```
+
+**Output:**
+
+```text
+production
+```
+
+---
+
+## Difference Between Command Line Arguments and Environment Variables
+
+| Feature | Command Line Arguments | Environment Variables |
+|---------|------------------------|-----------------------|
+| Definition | Values passed when running a script | Key-value configuration stored in the environment |
+| Access Method | `sys.argv`, `argparse` | `os.environ`, `os.getenv()` |
+| Scope | Passed to a particular command execution | Available to processes in the environment |
+| Usage | User input and script options | Configuration and credentials |
+| Example | `python app.py production` | `APP_ENV=production` |
+
+---
+
+## Real-World DevOps Examples
+
+### A. Command Line Arguments – AWS Automation
+
+Suppose you want to start or stop an EC2 instance by passing an action.
+
+```python
+import sys
+
+action = sys.argv[1]
+
+if action == "start":
+    print("Starting EC2 instance")
+
+elif action == "stop":
+    print("Stopping EC2 instance")
+
+else:
+    print("Invalid action")
+```
+
+**Run:**
+
+```bash
+python ec2.py start
+```
+
+**Output:**
+
+```text
+Starting EC2 instance
+```
+
+### B. Environment Variables – Application Configuration
+
+Suppose an application needs to know which environment it is running in.
+
+```python
+import os
+
+environment = os.getenv("APP_ENV", "development")
+
+print("Application Environment:", environment)
+```
+
+Set the variable in Linux:
+
+```bash
+export APP_ENV=production
+```
+
+**Output:**
+
+```text
+Application Environment: production
+```
+
+### Where Are These Used in DevOps?
+
+- **AWS:** Pass region, instance ID, and configuration to scripts.
+- **Docker:** Pass application configuration using environment variables.
+- **Kubernetes:** Configure containers using environment variables.
+- **Jenkins:** Pass build parameters and credentials to scripts.
+- **CI/CD:** Run deployment scripts for Dev, QA, and Production environments.
+
+---
+
+## Quick Revision – Interview Notes
+
+| Topic | Short Definition |
+|-------|------------------|
+| Command Line Arguments | Values passed to a script through the terminal |
+| `sys.argv` | Access command line arguments |
+| `argparse` | Parse command line arguments |
+| Environment Variables | Key-value configuration provided by the operating system |
+| `os.environ` | Access and manage environment variables |
+| `os.getenv()` | Read an environment variable |
+
+---
+
+## Important Points to Remember
+
+- `sys.argv` is used to access command line arguments.
+- `argparse` is useful for professional CLI scripts.
+- `os.environ` is used to access and set environment variables.
+- `os.getenv()` reads environment variables.
+- Command line arguments are generally used for script inputs.
+- Environment variables are generally used for application configuration.
+- Never commit passwords, API keys, or AWS credentials to GitHub.
+
+---
+
+
+## 🔸Day-6 Operators Python 
 
 
 
