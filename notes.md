@@ -507,9 +507,7 @@ print(result)
 
 ## 2. Modules in Python
 
-**Definition** :A module is a Python file (`.py`) that contains reusable code such as functions, variables, and classes.
-
-We can import a module into another Python program and use its functionality.
+**Definition** :A module is a Python file (`.py`) that contains reusable code such as functions, variables, and classes. We can import a module into another Python program and use its functionality. (Modules are collections of functions).
 
 ### Why Do We Use Modules?
 
