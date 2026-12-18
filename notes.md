@@ -1050,4 +1050,344 @@ Application Environment: production
 ## 🔸Day-6 Operators Python 
 
 
+# Python Operators
+
+## 1. What is an Operator?
+
+An operator is a special symbol used to perform operations on variables and values.
+
+Example:
+
+```python
+a = 10
+b = 5
+
+print(a + b)
+```
+
+Output:
+```text
+15
+```
+
+Python has 7 main types of operators.
+
+---
+
+## 2. Types of Operators
+
+### 1. Arithmetic Operators
+
+Used to perform mathematical calculations.
+
+| Operator | Description | Example | Output |
+|---|---|---|---|
+| `+` | Addition | `10 + 5` | `15` |
+| `-` | Subtraction | `10 - 5` | `5` |
+| `*` | Multiplication | `10 * 5` | `50` |
+| `/` | Division | `10 / 5` | `2.0` |
+| `%` | Modulus (remainder) | `10 % 3` | `1` |
+| `//` | Floor division | `10 // 3` | `3` |
+| `**` | Exponentiation | `2 ** 3` | `8` |
+
+Example:
+
+```python
+a = 10
+b = 3
+
+print(a + b)
+print(a % b)
+print(a // b)
+print(a ** b)
+```
+
+Output:
+```text
+13
+1
+3
+1000
+```
+
+### 2. Comparison Operators
+
+Used to compare two values. They return `True` or `False`.
+
+| Operator | Description |
+|---|---|
+| `==` | Equal to |
+| `!=` | Not equal to |
+| `>` | Greater than |
+| `<` | Less than |
+| `>=` | Greater than or equal to |
+| `<=` | Less than or equal to |
+
+Example:
+
+```python
+a = 10
+b = 5
+
+print(a > b)
+print(a == b)
+print(a != b)
+```
+
+Output:
+```text
+True
+False
+True
+```
+
+### 3. Assignment Operators
+
+Used to assign or update variable values.
+
+| Operator | Example | Same As |
+|---|---|---|
+| `=` | `x = 10` | Assign 10 |
+| `+=` | `x += 5` | `x = x + 5` |
+| `-=` | `x -= 5` | `x = x - 5` |
+| `*=` | `x *= 5` | `x = x * 5` |
+| `/=` | `x /= 5` | `x = x / 5` |
+| `%=` | `x %= 5` | `x = x % 5` |
+| `//=` | `x //= 5` | `x = x // 5` |
+| `**=` | `x **= 2` | `x = x ** 2` |
+
+Example:
+
+```python
+x = 10
+x += 5
+
+print(x)
+```
+
+Output:
+```text
+15
+```
+
+### 4. Logical Operators
+
+Used to combine conditional statements.
+
+| Operator | Description |
+|---|---|
+| `and` | True if both conditions are True |
+| `or` | True if at least one condition is True |
+| `not` | Reverses the result |
+
+Example:
+
+```python
+a = 10
+
+print(a > 5 and a < 20)
+print(a > 15 or a == 10)
+print(not(a > 5))
+```
+
+Output:
+```text
+True
+True
+False
+```
+
+### 5. Membership Operators
+
+Used to check whether a value exists in a sequence such as a string, list, or tuple.
+
+| Operator | Description |
+|---|---|
+| `in` | Checks whether a value exists |
+| `not in` | Checks whether a value does not exist |
+
+Example:
+
+```python
+services = ["EC2", "S3", "RDS"]
+
+print("EC2" in services)
+print("Lambda" not in services)
+```
+
+Output:
+```text
+True
+True
+```
+
+### 6. Identity Operators
+
+Used to check whether two variables refer to the same object in memory.
+
+| Operator | Description |
+|---|---|
+| `is` | Returns True if both refer to the same object |
+| `is not` | Returns True if they refer to different objects |
+
+Example:
+
+```python
+a = [1, 2, 3]
+b = a
+c = [1, 2, 3]
+
+print(a is b)
+print(a is c)
+print(a == c)
+```
+
+Output:
+```text
+True
+False
+True
+```
+
+**Important:**
+- `==` compares values.
+- `is` compares object identity.
+
+### 7. Bitwise Operators
+
+Used to perform operations on binary (bit-level) values.
+
+| Operator | Description |
+|---|---|
+| `&` | AND |
+| `|` | OR |
+| `^` | XOR |
+| `~` | NOT |
+| `<<` | Left shift |
+| `>>` | Right shift |
+
+Example:
+
+```python
+a = 5
+b = 3
+
+print(a & b)
+print(a | b)
+print(a ^ b)
+```
+
+Output:
+```text
+1
+7
+6
+```
+
+---
+
+## 3. Quick Revision
+
+| Operator Type | Operators | Purpose |
+|---|---|---|
+| Arithmetic | `+ - * / % // **` | Mathematical calculations |
+| Comparison | `== != > < >= <=` | Compare values |
+| Assignment | `= += -= *=` | Assign/update values |
+| Logical | `and or not` | Combine conditions |
+| Membership | `in`, `not in` | Check membership |
+| Identity | `is`, `is not` | Check object identity |
+| Bitwise | `& \| ^ ~ << >>` | Binary operations |
+
+---
+
+## 4. Important Interview Questions
+
+**Q1. What is the difference between `==` and `is`?**
+
+- `==` compares values.
+- `is` compares object identity.
+
+**Q2. What is the difference between `/` and `//`?**
+
+- `/` performs normal division.
+- `//` performs floor division.
+
+**Q3. What is the difference between `and` and `or`?**
+
+- `and` requires both conditions to be True.
+- `or` requires at least one condition to be True.
+
+**Q4. What does the modulus operator `%` do?**
+
+It returns the remainder after division.
+
+Example: `10 % 3 = 1`
+
+**Q5. What is a membership operator?**
+
+It checks whether a value exists in a sequence using `in` or `not in`.
+
+---
+
+## 5. DevOps Practical Examples
+
+### Example 1: Check CPU Utilization
+
+```python
+cpu_usage = 85
+
+if cpu_usage > 80:
+    print("High CPU Alert")
+else:
+    print("CPU is Normal")
+```
+
+Output:
+```text
+High CPU Alert
+```
+
+### Example 2: Check AWS Service
+
+```python
+services = ["EC2", "S3", "RDS"]
+
+if "EC2" in services:
+    print("EC2 service is available")
+```
+
+Output:
+```text
+EC2 service is available
+```
+
+### Example 3: Check Disk Usage
+
+```python
+disk_usage = 60
+
+if disk_usage >= 90:
+    print("Critical Disk Alert")
+else:
+    print("Disk Usage is Normal")
+```
+
+Output:
+```text
+Disk Usage is Normal
+```
+
+---
+
+## 6. Key Points to Remember
+
+- Operators perform operations on variables and values.
+- Comparison operators return `True` or `False`.
+- Logical operators combine conditions.
+- Membership operators check whether a value exists.
+- Identity operators compare object identity.
+- Arithmetic operators perform mathematical calculations.
+- Operators are commonly used in Python automation and DevOps scripts.
+
+
 
