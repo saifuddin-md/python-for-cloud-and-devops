@@ -1389,5 +1389,87 @@ Disk Usage is Normal
 - Arithmetic operators perform mathematical calculations.
 - Operators are commonly used in Python automation and DevOps scripts.
 
+---
 
+## 🔸Day-7 Conditional Handling (if, elif, else) in Python
+
+## What is Conditional Handling?
+
+Conditional handling allows Python to make decisions based on whether a condition is `True` or `False`.
+
+**Python provides three main conditional statements:**
+
+## 1. if Statement
+
+- Executes a block of code when a condition is `True`.
+
+```python
+age = 20
+
+if age >= 18:
+    print("You are eligible to vote")
+```
+
+## 2. elif Statement (Else If)
+
+- Used to check additional conditions if the previous condition is `False`.
+- You can use multiple `elif` statements.
+
+```python
+marks = 75
+
+if marks >= 90:
+    print("Grade A")
+elif marks >= 60:
+    print("Grade B")
+```
+
+## 3. else Statement
+
+- Executes when all previous conditions are `False`.
+- It does not require a condition.
+
+```python
+marks = 40
+
+if marks >= 60:
+    print("Pass")
+else:
+    print("Fail")
+```
+
+## 4. Complete Example (if, elif, else)
+
+```python
+marks = 85
+
+if marks >= 90:
+    print("Grade A")
+elif marks >= 75:
+    print("Grade B")
+elif marks >= 60:
+    print("Grade C")
+else:
+    print("Fail")
+```
+
+**Output:**
+```text
+Grade B
+```
+
+## Important Points
+
+| Keyword | Purpose |
+|---|---|
+| `if` | Checks the first condition |
+| `elif` | Checks additional conditions |
+| `else` | Executes when all conditions are False |
+
+## Remember
+
+- Use a colon (`:`) after `if`, `elif`, and `else`.
+- Use indentation (4 spaces) inside conditional blocks.
+- `elif` and `else` are optional.
+- Python executes only the first matching block in an if-elif-else chain.
 
