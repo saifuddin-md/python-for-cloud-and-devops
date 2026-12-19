@@ -1473,3 +1473,379 @@ Grade B
 - `elif` and `else` are optional.
 - Python executes only the first matching block in an if-elif-else chain.
 
+---
+## 🔸Day-8 # Lists and Tuples in Python
+
+
+# Lists and Tuples in Python
+
+Python provides two data structures to store multiple values in a single variable: **Lists and Tuples**.
+
+## 1. List in Python
+
+A **List** is used to store multiple items in a single variable.
+
+### Important Points:
+- Lists are ordered.
+- Lists are mutable (can be changed).
+- Lists allow duplicate values.
+- Lists are created using square brackets `[]`.
+
+### Example 1: Creating a List
+
+```python
+fruits = ["Apple", "Banana", "Mango"]
+
+print(fruits)
+```
+
+**Output:**
+```text
+['Apple', 'Banana', 'Mango']
+```
+
+### Example 2: Accessing List Items
+
+```python
+fruits = ["Apple", "Banana", "Mango"]
+
+print(fruits[0])
+print(fruits[1])
+print(fruits[2])
+```
+
+**Output:**
+```text
+Apple
+Banana
+Mango
+```
+
+### Example 3: Adding Items to a List
+
+```python
+fruits = ["Apple", "Banana"]
+
+fruits.append("Mango")
+
+print(fruits)
+```
+
+**Output:**
+```text
+['Apple', 'Banana', 'Mango']
+```
+
+### Example 4: Updating and Removing Items
+
+```python
+fruits = ["Apple", "Banana", "Mango"]
+
+fruits[1] = "Orange"
+fruits.remove("Mango")
+
+print(fruits)
+```
+
+**Output:**
+```text
+['Apple', 'Orange']
+```
+
+---
+
+## 2. Tuple in Python
+
+A **Tuple** is used to store multiple items in a single variable.
+
+### Important Points:
+- Tuples are ordered.
+- Tuples are immutable (cannot be changed).
+- Tuples allow duplicate values.
+- Tuples are created using parentheses `()`.
+
+### Example 1: Creating a Tuple
+
+```python
+fruits = ("Apple", "Banana", "Mango")
+
+print(fruits)
+```
+
+**Output:**
+```text
+('Apple', 'Banana', 'Mango')
+```
+
+### Example 2: Accessing Tuple Items
+
+```python
+fruits = ("Apple", "Banana", "Mango")
+
+print(fruits[0])
+print(fruits[1])
+```
+
+**Output:**
+```text
+Apple
+Banana
+```
+
+### Example 3: Tuple Does Not Allow Modification
+
+```python
+fruits = ("Apple", "Banana", "Mango")
+
+fruits[1] = "Orange"
+
+print(fruits)
+```
+
+**Output:**
+```text
+TypeError: 'tuple' object does not support item assignment
+```
+
+### Example 4: Finding Tuple Length
+
+```python
+fruits = ("Apple", "Banana", "Mango")
+
+print(len(fruits))
+```
+
+**Output:**
+```text
+3
+```
+
+---
+
+## 3. Difference Between List and Tuple
+
+| Feature | List | Tuple |
+|---|---|---|
+| Syntax | `[]` | `()` |
+| Ordered | Yes | Yes |
+| Mutable | Yes | No |
+| Duplicates | Allowed | Allowed |
+| Add/Remove items | Yes | No |
+| Modify items | Yes | No |
+
+---
+
+## 4. Real-World Examples
+
+### List Example
+
+Storing employee names when employees may be added or removed.
+
+```python
+employees = ["Rahul", "Amit", "John"]
+
+employees.append("David")
+
+print(employees)
+```
+
+**Output:**
+```text
+['Rahul', 'Amit', 'John', 'David']
+```
+
+### Tuple Example
+
+Storing fixed server configuration details.
+
+```python
+server = ("Linux", "Ubuntu", 22)
+
+print(server)
+```
+
+**Output:**
+```text
+('Linux', 'Ubuntu', 22)
+```
+
+---
+
+## 5. When to Use List and Tuple?
+
+- **List:** Use when you need to add, remove, or modify items.
+- **Tuple:** Use when you want to store data that should not be changed.
+
+## Remember
+
+- List = Mutable (Changeable).
+- Tuple = Immutable (Not Changeable).
+- Both support indexing, slicing, and duplicate values.
+
+---
+
+## 🔸Day-9 Loops
+
+
+# Loops in Python
+
+## What are Loops?
+
+**Loops** are used to execute a block of code repeatedly until a specific condition is met or all items in a sequence are processed.
+
+Python mainly provides two types of loops:
+
+1. `for` loop
+2. `while` loop
+
+---
+
+## 1. for Loop
+
+- Used to iterate over a sequence such as a List, Tuple, String, or Range.
+- Executes the code once for each item.
+
+### Example 1: Using for Loop
+
+```python
+for i in range(1, 6):
+    print(i)
+```
+
+**Output:**
+```text
+1
+2
+3
+4
+5
+```
+
+### Example 2: Loop Through a List
+
+```python
+fruits = ["Apple", "Banana", "Mango"]
+
+for fruit in fruits:
+    print(fruit)
+```
+
+**Output:**
+```text
+Apple
+Banana
+Mango
+```
+
+---
+
+## 2. while Loop
+
+- Executes a block of code as long as the condition is `True`.
+- Stops when the condition becomes `False`.
+
+### Example:
+
+```python
+count = 1
+
+while count <= 5:
+    print(count)
+    count += 1
+```
+
+**Output:**
+```text
+1
+2
+3
+4
+5
+```
+
+---
+
+## 3. break Statement
+
+- Used to stop a loop immediately, even if the condition is still `True`.
+
+### Example:
+
+```python
+for i in range(1, 6):
+    if i == 3:
+        break
+    print(i)
+```
+
+**Output:**
+```text
+1
+2
+```
+
+---
+
+## 4. continue Statement
+
+- Skips the current iteration and moves to the next iteration.
+
+### Example:
+
+```python
+for i in range(1, 6):
+    if i == 3:
+        continue
+    print(i)
+```
+
+**Output:**
+```text
+1
+2
+4
+5
+```
+
+---
+
+## 5. Difference Between for and while Loop
+
+| Feature | for Loop | while Loop |
+|---|---|---|
+| Usage | Iterates over a sequence | Runs while a condition is True |
+| Iterations | Often known in advance | May not be known |
+| Condition | Uses sequence or range | Checks a condition |
+| Example | `for i in range(5)` | `while count < 5` |
+
+---
+
+## 6. Real-World Example (DevOps)
+
+Loops are useful in DevOps automation for processing multiple servers.
+
+### Example:
+
+```python
+servers = ["Web-Server", "App-Server", "DB-Server"]
+
+for server in servers:
+    print("Checking:", server)
+```
+
+**Output:**
+```text
+Checking: Web-Server
+Checking: App-Server
+Checking: DB-Server
+```
+
+---
+
+## Remember
+
+- `for` = Iterates over a sequence.
+- `while` = Runs while a condition is True.
+- `break` = Stops the loop.
+- `continue` = Skips the current iteration.
+- Avoid infinite loops by ensuring the `while` condition can eventually become `False`.
