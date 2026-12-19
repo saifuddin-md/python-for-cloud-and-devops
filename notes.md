@@ -754,7 +754,7 @@ pip show requests
 
 ---
 
-## 🔸Day-5 Command Line Arguments & Environment Variables
+## 🔸Day-5 Command Line Arguments & Environment Variables, Input
 
 ## 1. Command Line Arguments in Python
 
@@ -952,6 +952,24 @@ production
 | Usage | User input and script options | Configuration and credentials |
 | Example | `python app.py production` | `APP_ENV=production` |
 
+## What is Input in Python?
+
+**Answer:** In Python, the input() function is used to take input from the user while a program is running. It allows users to enter data through the keyboard.
+
+### Example: 
+
+```python
+name = input("Enter your name: ")
+
+print("Hello", name)
+```
+
+**Output:**
+
+```text
+Enter your name: Saifuddin
+Hello Saifuddin
+```
 ---
 
 ## Real-World DevOps Examples
@@ -1684,16 +1702,13 @@ print(server)
 
 ---
 
-## 🔸Day-9 Loops
-
-
-# Loops in Python
+## 🔸Day-9 Loops in Python
 
 ## What are Loops?
 
 **Loops** are used to execute a block of code repeatedly until a specific condition is met or all items in a sequence are processed.
 
-Python mainly provides two types of loops:
+**Python mainly provides two types of loops:**
 
 1. `for` loop
 2. `while` loop
@@ -1809,7 +1824,7 @@ for i in range(1, 6):
 
 ---
 
-## 5. Difference Between for and while Loop
+## Difference Between for and while Loop
 
 | Feature | for Loop | while Loop |
 |---|---|---|
@@ -1820,7 +1835,7 @@ for i in range(1, 6):
 
 ---
 
-## 6. Real-World Example (DevOps)
+## Real-World Example (DevOps)
 
 Loops are useful in DevOps automation for processing multiple servers.
 
@@ -1849,3 +1864,7 @@ Checking: DB-Server
 - `break` = Stops the loop.
 - `continue` = Skips the current iteration.
 - Avoid infinite loops by ensuring the `while` condition can eventually become `False`.
+
+---
+
+# 🔸 Day-3 
